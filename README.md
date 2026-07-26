@@ -40,7 +40,21 @@ Yale University, the Salk Institute, and biotechnology R&D.
 ## Research and scientific impact
 
 - PhD in Plant Molecular Biology from Cornell University
-- Research experience across academic and biotechnology environments
+- **North Carolina State University — meristem and stem-cell biology:** used
+  FACS-based cell isolation and high-resolution, cell-type-specific
+  transcriptomics to investigate gene-expression dynamics during ovule,
+  meristem, and early seed development.
+- **Yale School of Medicine — genome stability and cancer-relevant biology:**
+  investigated histone H3.1 function in DNA replication and repair, connecting
+  chromatin regulation with genome-stability mechanisms and BRCA1-related
+  cancer biology.
+- **Salk Institute — plant genomics and carbon-sequestration research:** combined
+  RNA-seq, bioinformatics, phenotyping, and molecular biology to study root
+  periderm development, identify the WRKY47 regulator, and support strategies
+  for increasing durable root biomass and carbon storage.
+- **Biotechnology R&D in Switzerland:** integrates molecular biology,
+  bioinformatics, experimental design, sensory analytics, and agronomic data
+  to improve breeding and research decisions.
 - Publications in journals including *Science*, *The Plant Cell*, *Nature Plants*,
   *Development*, and *Plant Phenomics*
 - Inventor on a commercially licensed plant-biotechnology patent
