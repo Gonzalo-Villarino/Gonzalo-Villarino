@@ -1,6 +1,6 @@
 # Gonzalo Villarino, PhD
 
-### Data Scientist · Molecular Biologist · Scientific AI
+### Data Scientist · Molecular Biologist
 
 I build reproducible analytical systems that connect biological research,
 statistics, machine learning, and clear scientific communication. My work spans
