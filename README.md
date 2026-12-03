@@ -48,3 +48,8 @@ Yale University, the Salk Institute, and biotechnology R&D.
 ## Collaborative research
 
 [**Light Mode PG-CATA**](https://github.com/PuregeneAG/Light_Mode_PG_CATA) — a collaborative research project hosted by Puregene. I built the R analysis workflows and reusable sensory-analysis tool.
+
+
+## Published research
+
+**Villarino Pizarro et al. (2026).** [Genome-wide SNP genotyping and chemotype profiling of commercial Swiss CBD hemp flowers](https://doi.org/10.1186/s42238-026-00533-6). *Journal of Cannabis Research*. [Analysis code](https://github.com/Gonzalo-Villarino/swiss-cbd-survey).
