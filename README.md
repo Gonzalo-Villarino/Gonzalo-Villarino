@@ -43,3 +43,8 @@ Yale University, the Salk Institute, and biotechnology R&D.
 | Scientific AI | NLP, retrieval-augmented generation, Hugging Face embeddings, agentic workflows, FastAPI |
 | Statistics | Mixed-effects models, GLMs, hypothesis testing, permutation tests, FDR correction, multivariate analysis |
 | Biological data | RNA-seq, genomics, genotype–phenotype analysis, experimental design, sensory and phenotypic data |
+
+
+## Collaborative research
+
+[**Light Mode PG-CATA**](https://github.com/PuregeneAG/Light_Mode_PG_CATA) — a collaborative research project hosted by Puregene. I built the R analysis workflows and reusable sensory-analysis tool.
