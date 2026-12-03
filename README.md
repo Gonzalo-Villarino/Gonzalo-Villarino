@@ -20,6 +20,8 @@ Yale University, the Salk Institute, and biotechnology R&D.
 [![Email](https://img.shields.io/badge/Email-ghv8%40cornell.edu-EA4335?logo=gmail)](mailto:ghv8@cornell.edu)
 
 
+[Portfolio](https://gonzalovillarino.com) · [LinkedIn](https://www.linkedin.com/in/gonzalo-villarino-829040a/) · [ORCID](https://orcid.org/0000-0003-2832-6785)
+
 ## Featured data-science projects
 
 
@@ -29,7 +31,7 @@ Yale University, the Salk Institute, and biotechnology R&D.
 | [Aroma Panel-to-Flower ML](https://github.com/Gonzalo-Villarino/Aroma-Panel-Flower-ML) | Leakage-safe feature engineering, Logistic Regression and Random Forest benchmarking, grouped cross-validation by flower, probability calibration metrics, FastAPI, Docker, and R panel-training analytics. |
 | [Scientific Sensory RAG](https://github.com/Gonzalo-Villarino/Scientific-Sensory-RAG) | Evidence-grounded scientific retrieval, optional Hugging Face embeddings, agentic retrieve–evaluate–answer workflows, FastAPI, explainable quality monitoring, mixed-effects models, and CI. |
 | [Aroma Sensory Analysis](https://github.com/Gonzalo-Villarino/Aroma-Sensory-Analysis) | CATA preprocessing, Jaccard repeatability, odds ratios, forest plots, automated reporting, panelist QC, and reproducible R/Python workflows. |
-| [Swiss CBD Survey](https://github.com/Gonzalo-Villarino/swiss-cbd-survey) | Reproducible statistical analyses and publication figures for genetic and chemical survey data. |
+| [Swiss CBD Survey](https://github.com/Gonzalo-Villarino/swiss-cbd-survey) | Collaborative published research: I wrote the manuscript and developed Figures 1–3 in R. Marc W. Schmid performed the genomic analysis; the paper credits the full author team. |
 | [edgeR GLM CMM Arabidopsis](https://github.com/Gonzalo-Villarino/edgeR_GLM_CMM_Arabidopsis) | RNA-seq differential-expression analysis using generalized linear models. |
 | [Elastic Script](https://github.com/Gonzalo-Villarino/Elastic-Script) | Python PDF text extraction and structured NDJSON generation for downstream search indexing. |
 
@@ -52,4 +54,5 @@ Yale University, the Salk Institute, and biotechnology R&D.
 
 ## Published research
 
-**Villarino Pizarro et al. (2026).** [Genome-wide SNP genotyping and chemotype profiling of commercial Swiss CBD hemp flowers](https://doi.org/10.1186/s42238-026-00533-6). *Journal of Cannabis Research*. [Analysis code](https://github.com/Gonzalo-Villarino/swiss-cbd-survey).
+**Villarino Pizarro et al. (2026).** [Genome-wide SNP genotyping and chemotype profiling of commercial Swiss CBD hemp flowers](https://doi.org/10.1186/s42238-026-00533-6). *Journal of Cannabis Research*. [Figure scripts (Figs 1–3)](https://github.com/Gonzalo-Villarino/swiss-cbd-survey).
+
